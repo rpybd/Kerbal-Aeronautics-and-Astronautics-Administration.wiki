@@ -1,4 +1,4 @@
-**_Kerbal Aeronautics and Astronautics Administration_(KAAA)** 是Kerbin最重要也是规模最庞大的机构之一，负责制定、执行Kerbin的航空航天计划，并开展航空科学和航天科学的研究。KAAA的目的是通过探索Kerbin及太空以发展空天科学并最终帮助Kerbals踏足乃至走向深空，同时还具有向外界承接空天任务、向大众宣传普及航空航天知识等职能。
+**_Kerbal Aeronautics and Astronautics Administration_(KAAA)** 是Kerbin最重要也是规模最庞大的机构之一，负责制定、执行Kerbin的航空航天计划，并开展航空科学和航天科学的研究，其前身是[Kerbin太空探测委员会](wiki/Kerbin-Space-Exploration-Committee-(KSEC))（KSEC）。KAAA的目的是通过探索Kerbin及太空以发展空天科学并最终帮助Kerbals踏足乃至走向深空，同时还具有向外界承接空天任务、向大众宣传普及航空航天知识等职能。
 1. [历史](#历史)
 1. [架构与职能](#架构与职能)
 1. [科技进展](#科技进展)
