@@ -5,3 +5,7 @@
 [Kerbal Space Center](Kerbal-Space-Center)
 
 [Kerbin Ground Communication Stations](Kerbin-Ground-Communication-Stations)
+
+[DeepSpace Detection Net](DeepSpace-Detection-Net)
+
+[kerbNet](KerbNet)
