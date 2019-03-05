@@ -42,7 +42,31 @@
 *** 
 ## 配套机构与企业
 
+&emsp;&emsp;被裁撤前的KSEC已经形成健全的主体-配套体系，并在逐步构建完善的产业链。KSEC除依托下辖的部门进行研究与开发工作外，还有管辖机构与配套机构。管辖机构一般是被合并的机构拆分出的、与其他机构合作成立的、划拨管辖的实体；配套机构负责为KSEC提供技术与情报支持、部件材料等。
 
+**主要管辖机构**
+
+[深空探测网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSapce-Detection-Net)（**_[DeepSpace Detection Net](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSapce-Detection-Net)_, [DSDN](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSapce-Detection-Net)**）
+
+[Kerbin地面通信站](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)（**_[Kerbin Ground Communication Stations](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)_, [KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)**）
+
+**_[kerbNet](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/KerbNet)_**
+
+实验工程集团
+
+集成积分企业
+
+探测动力有限公司
+
+**主要配套机构**
+
+Jebediah Kerman废品回收和飞船部件公司
+
+坎灵顿模型火箭和纸制品有限公司
+
+O.M.B.爆破企业
+
+歌利亚国家制造厂
 *** 
 ## 历任主席
 
