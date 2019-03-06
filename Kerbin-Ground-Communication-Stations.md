@@ -2,4 +2,4 @@
 
 &emsp;&emsp;最初KGCSs很好地完成了它的任务，但随着太空探索范围的扩大、距离的增长与通信要求的提高，[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)决定以KGCSs为基础建设[深空通信网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Communication-Net)（[**_Deep Space Communication Net_**](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Communication-Net), [DSCN](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Communication-Net)），以满足深空与近轨航天器的通信控制需求。其包括地面部分与太空部分，地面部分即KGCSs，太空部分包括地外地面基地、空间站的通信设施与轨道通信卫星。
 
-&emsp;&emsp;
+&emsp;&emsp;KGCSs是由[KSEC](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Space-Exploration-Committee)建设的，由于投入过大且建成后没有太多通信需求，被强制出售给商业公司，仅保留管辖权。然而在商业公司的运作下KGCSs维护不利频繁出现问题，且通信资费过高，在可预见的未来一定会阻碍太空事业的正常工作。因此在有识之士的奔走与舆论的帮助下，[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)成立后不仅接收了管辖权，还一并回购了KGCSs。由此KGCSs成为了[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)真正的一部分。
