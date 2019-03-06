@@ -1,0 +1,1 @@
+[深空探测网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Detection-Net)（**_[Deep Space Detection Net](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Detection-Net)_, [DSDN](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Detection-Net)**）
