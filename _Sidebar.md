@@ -6,6 +6,6 @@
 
 [Kerbin Ground Communication Stations](Kerbin-Ground-Communication-Stations)
 
-[DeepSpace Detection Net](DeepSpace-Detection-Net)
+[Deep Space Detection Net](Deep-Space-Detection-Net)
 
 [kerbNet](KerbNet)
