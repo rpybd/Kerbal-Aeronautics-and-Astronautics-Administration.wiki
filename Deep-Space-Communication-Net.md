@@ -1,1 +1,1 @@
-&emsp;&emsp;[深空通信网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Communication-Net)（[**_Deep Space Communication Net_**](Deep-Space-Communication-Net), [DSCN](Deep-Space-Communication-Net)）
+&emsp;&emsp;深空通信网（**_Deep Space Communication Net_**, DSCN）
