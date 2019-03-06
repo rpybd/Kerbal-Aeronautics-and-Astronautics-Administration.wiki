@@ -18,7 +18,7 @@
 
 **中期**
 
-&emsp;&emsp;尽管被寄予很高的期望，但航天开拓的难度确实超出了Kerbals的想象。KSEC尚不能确定基础科学是否能给航天技术足够的支撑，同时由于对太空的不了解很难有的放矢针对性地进行论证与技术开发（这一时期Kerbals甚至没有足够的手段对Moho进行有效探测！）。除此之外技术上的开发也举步维艰，早已设计定型的[红石1-A](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Redstone-Rocket#1-A)在制造过程中遇到无数问题：缺乏足够强度的材料、箭载计算机功能不足、很难通过风洞测试等，甚至连发动机都由于冷却、喷嘴结构等问题性未能达到最低工作要求。尽管在实际工作中遭遇了很大的困难，但KSEC仍然在尽力完成本职工作，并取得了一定的成果。例如在第三任主席 _Haskell Kerman_ 的主持下，KSEC联合深空探测所建设了2个大型天文射电望远镜站（这在之后成为了[深空探测网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSapce-Detection-Net)的一部分），用于观测Kerbol系及地外天体，具有不可忽视的作用。KSEC建立四年多后，以 _Haskell Kerman_ 因病休养，他的两位副主席被替换为分界点，KSEC逐步陷入泥淖，进入了它历史的中期。随着KSEC内部人员组成的变化与政治环境的复杂化，大量的“特殊人才”起到的阻碍作用越来越明显。尽管有第五任主席 _Bureau Kerman_ 这样的真正的特殊人才，但KSEC确实不可避免地走向了衰落。_Bureau Kerman_ 提出要增强KSEC的职能，利用各种资源推进委员会的工作。因此 _Bureau Kerman_ 将工程办公室升为工程部并与Kerbin工程院建立对口合作关系；撤销可行性研究与计划办公室、外联办公室，设立规划部；将技术办公室升为航天科技部；同时合并Kerbin航天所与深空探测所等相关机构，扩充了KSEC的实力。他还为KSEC申请到了与其他机构的联合研究权，并提高了预算。无论这些举动效果如何，_Bureau Kerman_ 都表明了他的雄心壮志与能力，KSEC的架构也趋于完善。仅靠 _Bureau Kerman_ 并未遏止住KSEC的颓势，其后六任主席不三年多的任期里KSEC工作进展缓慢、丑闻不断，让Kerbals对其逐渐失去了信心。
+&emsp;&emsp;尽管被寄予很高的期望，但航天开拓的难度确实超出了Kerbals的想象。KSEC尚不能确定基础科学是否能给航天技术足够的支撑，同时由于对太空的不了解很难有的放矢针对性地进行论证与技术开发（这一时期Kerbals甚至没有足够的手段对Moho进行有效探测！）。除此之外技术上的开发也举步维艰，早已设计定型的[红石1-A](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Redstone-Rocket#1-A)在制造过程中遇到无数问题：缺乏足够强度的材料、箭载计算机功能不足、很难通过风洞测试等，甚至连发动机都由于冷却、喷嘴结构等问题性未能达到最低工作要求。尽管在实际工作中遭遇了很大的困难，但KSEC仍然在尽力完成本职工作，并取得了一定的成果。例如在第三任主席 _Haskell Kerman_ 的主持下，KSEC联合深空探测所建设了2个大型天文射电望远镜站（这在之后成为了[深空探测网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSpace-Detection-Net)的一部分），用于观测Kerbol系及地外天体，具有不可忽视的作用。KSEC建立四年多后，以 _Haskell Kerman_ 因病休养，他的两位副主席被替换为分界点，KSEC逐步陷入泥淖，进入了它历史的中期。随着KSEC内部人员组成的变化与政治环境的复杂化，大量的“特殊人才”起到的阻碍作用越来越明显。尽管有第五任主席 _Bureau Kerman_ 这样的真正的特殊人才，但KSEC确实不可避免地走向了衰落。_Bureau Kerman_ 提出要增强KSEC的职能，利用各种资源推进委员会的工作。因此 _Bureau Kerman_ 将工程办公室升为工程部并与Kerbin工程院建立对口合作关系；撤销可行性研究与计划办公室、外联办公室，设立规划部；将技术办公室升为航天科技部；同时合并Kerbin航天所与深空探测所等相关机构，扩充了KSEC的实力。他还为KSEC申请到了与其他机构的联合研究权，并提高了预算。无论这些举动效果如何，_Bureau Kerman_ 都表明了他的雄心壮志与能力，KSEC的架构也趋于完善。仅靠 _Bureau Kerman_ 并未遏止住KSEC的颓势，其后六任主席不三年多的任期里KSEC工作进展缓慢、丑闻不断，让Kerbals对其逐渐失去了信心。
 
 &emsp;&emsp;经过 _Bureau Kerman_ 的重整，KSEC除主席-副主席的领导架构不变外，下设一级部门五个：规划部、航天科技部、工程部、行政部、总务部，二级部门四个：财务处、安全处、联络处、后勤处，同时与大量相关机构建立高等级的合作关系。
 
@@ -30,15 +30,35 @@
 
 &emsp;&emsp;可惜的是，积劳成疾让 _Fract Kerman_ 过早地告别了他的航天梦。在他死后， _Deaul Kerman_ 接过了他的位置，成为了KSEC第十三任主席。_Deaul Kerman_ 曾担任KSEC工程部的总工程师，工程师的素养让他能够很好地把控KSEC的方向，政治氛围浓厚的家庭背景让他具有独特的眼光。他提出要让大众参与到伟大的航天事业中来，因此他在任期间设立管理中心施行诸多政策，与众多研究机构合作以推动研究进程；大力宣传太空计划，向大众普及航天知识并激发他们的热情；争取政治资源与经济支持，为KSEC的发展扩宽道路。同时他积极准备太空计划，在建立实验性太空基地的基础上选址规划了[Kerbal太空中心](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbal-Space-Center)（**_[Kerbal Space Center](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbal-Space-Center)_, [KSC](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbal-Space-Center)**）和[Kerbin地面通信站](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)（**_[Kerbin Ground Communication Stations](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)_, [KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)**），为将来的太空计划打下基础。在他猝然而终的短短十个月任期内，他催生了[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)的雏形，这足以能给黯然下台的他些许慰藉。
 
-&emsp;&emsp;KSEC第十四任主席毫无政治背景——他来自一个商人家庭。作为KSEC公关部的部长，_Iovcy Kerman_ 很早就意识到，航天事业的发展不能仅依赖于政策或一时的狂热，而应与Kerbin的发展和大众的生活相结合，因此KSEC必须要走可持续的发展道路。他提出商业发射与科学研究将是今后太空计划的主要目的，因此KSEC需要建立配套的架构与政策来提供保障。为此，他建立了任务控制中心，准备承担外界发射任务；合并工程研究院与科学中心建立科研部，以集中力量进行研发。最重要的是，他建立扶持了众多航空支撑企业如实验工程集团、集成积分企业、坎巴拉运动有限公司、泽通电子等——因为他凭借敏锐的直觉预见到，随着航空事业的发展，众多生产、维护、管理等支撑企业将在航天业中占据重要地位，为了控制成本与掌握话语权，KSEC要对这些企业有足够的掌控力。正是因为这样的举动，KSEC乃至其继承者[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)能在之后的航空航天事业发展中牢牢掌握话语权，并集中最大的力量发展空间计划，即便这是以 _Iovcy Kerman_ 同样黯然下台的结局为代价。
+&emsp;&emsp;KSEC第十四任主席毫无政治背景——他来自一个商人家庭。作为KSEC公关部的部长，_Iovcy Kerman_ 很早就意识到，航天事业的发展不能仅依赖于政策或一时的狂热，而应与Kerbin的发展和大众的生活相结合，因此KSEC必须要走可持续的发展道路。他提出商业发射与科学研究将是今后太空计划的主要目的，因此KSEC需要建立配套的架构与政策来提供保障。为此，他建立了任务控制中心，准备承担外界发射任务；合并工程研究院与科学中心建立科研部，以集中力量进行研发。最重要的是，他开始建立扶持众多航空支撑企业如之后的实验工程集团、集成积分企业、坎巴拉运动有限公司、泽通电子等——因为他凭借敏锐的直觉预见到，随着航空事业的发展，众多生产、维护、管理等支撑企业将在航天业中占据重要地位，为了控制成本与掌握话语权，KSEC要对这些企业有足够的掌控力。正是因为这样的举动，KSEC乃至其继承者[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)能在之后的航空航天事业发展中牢牢掌握话语权，并集中最大的力量发展空间计划，即便这是以 _Iovcy Kerman_ 同样黯然下台的结局为代价。
 
 &emsp;&emsp;两任主席戛然而止的工作引发了公众的不满，这或许得益于 _Deaul Kerman_ 的努力。迫于压力，也由于KSEC已经超额完成了它设立之初的使命，[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)诞生了。为了更好地执行、发展、引导空间计划，并通过空间计划的发展创造美好未来，Kerbals重组KSEC并以此为基础创立了[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)——一个独立的、去行政化的、综合性的空间计划机构。[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)在KSEC的基础上，融合一部分航空研究所与实验机构，并吸收了一些外界资源，集生产、研发、制定、实施、维护为一体，为Kerbals提供完善的空间计划支持。尽管KSEC从未执行过真正的太空发射任务，但其仍在空间探索、航天器设计、技术路线确立方面都取得了很高的成就，在航空科学与工程学上也取得了长足的进步。与此同时，在几任主席（_Fract Kerman_、_Deaul Kerman_、_Iovcy Kerman_）的带领与全体成员的共同努力下，KSEC确立了完善的体系架构与专门的职能，掌握了大量资源，并最终蜕变成为[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)。Kerbals相信，[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)将帮助他们成功迈入深空，征服Kerbol系乃至宇宙。
 
-&emsp;&emsp;经过改革，KSEC由主席办公室制定太空计划并行使管理职能，联席委员会负责审议太空计划与行政事务。联席委员会由主席团（主席与副主席）、各部门负责人、科学部委员、各相关机构委员等组成。KSEC下设科技部（由科技中心、工程研究院合并）、运营部、公关部、财务部四个一级部门，考评组、监督组两个常设工作组。此时KSEC的架构已经完全确立，也被之后的[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)所借鉴采用。
+&emsp;&emsp;经过改革，KSEC由主席办公室行使管理职能，与科技部运营部一同制定太空计划，联席委员会负责审议太空计划与行政事务。联席委员会由主席团（主席与副主席）、各部门负责人、科学部委员、各相关机构委员等组成。KSEC下设科技部（由科技中心、工程研究院合并）、运营部、公关部、财务部四个一级部门，考评组、监督组两个常设工作组。此时KSEC的架构已经完全确立，也被之后的[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)所借鉴采用。
 *** 
 ## 成果
 
+**航天器设计与制造**
 
+&emsp;&emsp;KSEC设计了第一种多级火箭——[红石1-A](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Redstone-Rocket#1-A)，后来以其为蓝本设计制造了多个改进版，组成了第一个多级火箭系列（[红石系列火箭](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Redstone-Rocket)）。[红石1-A](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Redstone-Rocket#1-A)同时也是第一枚完成制造的多级火箭。
+
+&emsp;&emsp;之后KSEC设计了多种航天器，但大多因为技术问题未能制造。由于设计理念与技术太过超前，更像是科幻作品。所幸KSEC的大胆思想小心论证严谨设计使得这些航天器设计的科学性有所保障，至于可靠性就要靠继承者[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)来验证了。代表设计有：李尔星A1、动力之翼、两级着陆器和离子动力太空探测器。
+
+**科技研究**
+
+&emsp;&emsp;KSEC确立了_`立足实际工作，深度参与科学研究`_的指导思想，在科研方面也取得了很高的成就。KSEC在提出完善科技体系并依托科研部门沿此进发的同时在技术开发方面逐步推进，依托C7航天部门、运动部件专家组等部门打造研究-设计-制造的完整流程，在科学与工程学上都具有很高的话语权。
+
+&emsp;&emsp;KSEC的科技体系从基础火箭学、工程学入门等起点开始，逐步扩宽、交叉，构建了一个严密的科技树，很好地指导了未来的航空航天科技研发。虽然在之后依托科技树的科研工作中巨量的科研花费和科技树自身的复杂度广受诟病，但Kerbals也确实想不出一个更好的设计了。
+
+**架构与体系**
+
+&emsp;&emsp;KSEC的管理体系令不少人啧啧称奇。主席是名副其实的掌舵人，依靠主席办公室指导整个KSEC的日常工作，使其得以有条不紊地开展。同时由主席办、科技部与运营部共同制定的太空计划兼具了科学性、先进性与可行性，很好地契合KSEC发展进程。有联席委员会协调内外、考评与监督组规范内部，科技部、运营部、公关部、财务部四部门各司其职，使得KSEC能顺利开展工作。
+
+&emsp;&emsp;航天工作的开展同样需要其他机构的协助。KSEC构建了一个完善的合作支撑体系：通过管辖机构保证对基础设施与重要商业机构的控制力，为航天工作汇聚力量、减小阻力；通过合作机构集思广益，众志成城共同推进航天发展。除此之外，KSEC还通过扶持、控股、自建等方式成立了一大批有技术、有实力、有潜力的航天企业，很好地解决了成本、发展路线、产业链等问题。正是依托这样一个完善的合作支撑体系，KSEC才能集中最大的力量有力推动航天事业的发展。
+
+**社会影响**
+
+&emsp;&emsp;通过宣传普及、有限开放等手段，KSEC使太空事业深入人心，培养了公众热情，也为一个广大的航空航天市场。由公关部负责，通过与院校合作利用课程、兴趣活动、参观等手段从小培养Kerbals的航天热情；利用媒体向公众普及知识、增进了解以获取支持。这些举动效果卓著，使得KSEC具有了巨大的社会影响力。
 *** 
 ## 配套机构与企业
 
@@ -46,11 +66,11 @@
 
 **主要管辖机构**
 
-&emsp;&emsp;[深空探测网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSapce-Detection-Net)（**_[DeepSpace Detection Net](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSapce-Detection-Net)_, [DSDN](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSapce-Detection-Net)**）
+&emsp;&emsp;[深空探测网](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSpace-Detection-Net)（**_[DeepSpace Detection Net](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSpace-Detection-Net)_, [DSDN](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/DeepSpace-Detection-Net)**）
 
 &emsp;&emsp;[Kerbin地面通信站](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)（**_[Kerbin Ground Communication Stations](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)_, [KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)**）
 
-&emsp;&emsp;**_[kerbNet](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/KerbNet)_**
+&emsp;&emsp;[kerbNet](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/KerbNet)
 
 &emsp;&emsp;实验工程集团
 
