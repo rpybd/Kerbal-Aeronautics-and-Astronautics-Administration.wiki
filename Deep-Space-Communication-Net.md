@@ -13,11 +13,11 @@
 
 **太空部分**
 
-&emsp;&emsp;Kerbol轨道
+* Kerbol轨道
 
 &emsp;&emsp;&emsp;&emsp;Kerbal轨道核心中继卫星（建设中，共投放三颗卫星，已入轨两颗，一颗处于转移轨道）
 
-&emsp;&emsp;Kerbal系
+* Kerbal系
 
 &emsp;&emsp;&emsp;&emsp;Kerbal同步轨道核心中继卫星
 
