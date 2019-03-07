@@ -4,7 +4,7 @@
 ## 架构与职能
 [Kerbal Space Center](Kerbal-Space-Center)
 
-[Kerbin Ground Communication Stations](Kerbin-Ground-Communication-Stations)
+[Deep Space Network / Kerbin Ground Communication Stations](Deep-Space-Network)
 
 [Deep Space Detection Net](Deep-Space-Detection-Net)
 
