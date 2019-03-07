@@ -1,1 +1,26 @@
-&emsp;&emsp;深空通信网（**_Deep Space Communication Net_**, DSCN）
+&emsp;&emsp;深空通信网（**_Deep Space Communication Net_**, DSCN）是[Kerbal航空航天局](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)（[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)）建立中的太空通信网络，负责为航天器，尤其是深空航天器提供可靠的通信链路与中继服务。DSCN由Kerbin部分与太空部分组成，Kerbin部分即以[Kerbal太空中心](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbal-Space-Center)（[KSC](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbal-Space-Center)）为核心的[Kerbin地面通信站](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)（[KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)），太空部分包括地外地面基地、空间站的通信设施与轨道通信卫星。DSCN将随太空探索进程逐步建立。
+
+## 缘起
+
+&emsp;&emsp;[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)在接替[Kerbin太空探测委员会](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Space-Exploration-Committee)（[KSEC](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Space-Exploration-Committee)）成为太空计划的主导机构后进行多次发射，执行了一系列极富意义的太空任务。在这一过程中，[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)逐渐发现了一些问题，其中最严重也最迫切的就是与航天器的通信问题。
+
+&emsp;&emsp;受限于通信技术，[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)的追踪站能与航天器建立的通信链路距离是有限的。虽然经过多次升级[KSC](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbal-Space-Center)及[KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)的通信功率已经提高到250G，但由于能在航天器上使用的通信天线性能有限，小型探测器通信功率不足经常出现丢失连接无法控制或传输数据的情况。即便最新开发的 _Communotron 88-88 / RA-100_ 能提供最大100G的通信功率，足以覆盖Kerbol全系，但并非适用于所有航天器。同时天体遮挡等原因也常常导致通信中断。有鉴于此，[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)决定在[KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)的基础上建立一个太空通信网，通过轨道通信卫星为小型探测器或遮挡情况提供中继服务。之后随着月面基地的建立，又将地外地面基地与空间站的通信设施纳入DSCN的范畴。
+***
+## 组成
+**Kerbin部分**
+
+&emsp;&emsp;[KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbin-Ground-Communication-Stations)，包括收割机山丘站、奈岛站、梅萨南方站、环形撞击坑站、北方一号站、拜科巴努尔站与KSC等站点，能提供250G的通信功率。
+
+**太空部分**
+
+&emsp;&emsp;Kerbol轨道
+
+&emsp;&emsp;&emsp;&emsp;Kerbal轨道核心中继卫星（建设中，共投放三颗卫星，已入轨两颗，一颗处于转移轨道）
+
+&emsp;&emsp;Kerbal系
+
+&emsp;&emsp;&emsp;&emsp;Kerbal同步轨道核心中继卫星
+
+&emsp;&emsp;&emsp;&emsp;Mun轨道中继卫星
+
+&emsp;&emsp;&emsp;&emsp;Mun月宫地面基地通信模组
