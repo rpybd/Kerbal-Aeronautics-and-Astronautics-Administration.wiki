@@ -50,7 +50,9 @@
 
 &emsp;&emsp;KSEC的科技体系从基础火箭学、工程学入门等起点开始，逐步扩宽、交叉，构建了一个严密的科技树，很好地指导了未来的航空航天科技研发。虽然由于之后依托科技树的科研工作巨量的科研花费和科技树自身的复杂度广受诟病，但Kerbals也确实想不出一个更好的设计了。
 
-**架构与体系**
+**基础建设与体系架构**
+
+&emsp;&emsp;经过几代KSECers的艰苦建设，KSEC已经建成了[KSC](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Kerbal-Space-Center)、[DSDN](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Detection-Net)与[KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Network)等重要的航空航天基础设施，配合包括地面制造、发射、控制、维护相关功能的健全体系，KSEC为之后的太空探索打下了坚实的基础。
 
 &emsp;&emsp;KSEC的管理体系令不少人啧啧称奇。主席是名副其实的掌舵人，依靠主席办公室指导整个KSEC的日常工作，使其得以有条不紊地开展。同时由主席办、科技部与运营部共同制定的太空计划兼具了科学性、先进性与可行性，很好地契合KSEC发展进程。有联席委员会协调内外、考评与监督组规范内部，科技部、运营部、公关部、财务部四部门各司其职，使得KSEC能顺利开展工作。
 
