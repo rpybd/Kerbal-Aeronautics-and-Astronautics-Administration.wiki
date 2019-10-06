@@ -6,6 +6,4 @@
 
 [Deep Space Network](Deep-Space-Network)
 
-[Deep Space Detection Net](Deep-Space-Communication-Net)
-
 [kerbNet](KerbNet)
