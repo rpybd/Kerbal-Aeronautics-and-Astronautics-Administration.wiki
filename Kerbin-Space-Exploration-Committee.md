@@ -72,8 +72,6 @@
 
 &emsp;&emsp;[Kerbin地面通信站](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Communication-Net)（**_[Kerbin Ground Communication Stations](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Communication-Net)_**, [KGCSs](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Deep-Space-Communication-Net)）
 
-&emsp;&emsp;[KerbNet](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/KerbNet)
-
 &emsp;&emsp;实验工程集团
 
 &emsp;&emsp;集成积分企业
