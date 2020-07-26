@@ -1,4 +1,4 @@
-&emsp;&emsp;Kerbin太空探测委员会（**_Kerbin Space Exploration Committee_, KSEC**）诞生于Kerbals蓬勃兴起的对太空的好奇与探索太空的热情中。为了更好地评估太空行动的可行性并指导太空计划，Kerbals设立了一个研究与咨询机构，以推动空间探索。在最初的低谷后，得益于 _Fract Kerman_ 等卓越领导人的努力，KSEC最终走出泥潭并很好地完成了使命，有力地推动了太空事业的发展。为了更好地执行太空计划，KSEC最终解散，并将其设备、资产与人员转移至新创立的[Kerbal航空航天局](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)（[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)）。KSEC启航了Kerbals的航天事业，并以其突出的贡献催生了[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)。
+&emsp;&emsp;Kerbin太空探测委员会（**_Kerbin Space Exploration Committee_, KSEC**）诞生于Kerbals蓬勃兴起的对太空的好奇与探索太空的热情中。为了更好地评估太空行动的可行性并指导太空计划，Kerbals设立了一个研究与咨询机构，以推动空间探索。在最初的低谷后，得益于 _Fract Kerman_ 等卓越领导人的努力，KSEC最终走出泥潭并很好地完成了使命，有力地推动了太空事业的发展。为了更好地执行太空计划，KSEC最终解散，并将其设备、资产与人员转移至新创立的[Kerbal航空航天局](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)（[KAAA](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki)）。KSEC启航了Kerbals的航天事业，并以其突出的贡献催生了[KAAA](home)。
 
 1. [沿革](#沿革)
 1. [成果](#成果)
