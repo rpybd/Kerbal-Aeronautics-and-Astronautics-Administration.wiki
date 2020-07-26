@@ -15,18 +15,20 @@
 ## 组成
 **Kerbin部分**
 
-&emsp;&emsp;KGCSs，包括收割机山丘站、奈岛站、梅萨南方站、环形撞击坑站、北方一号站、拜科巴努尔站与KSC等站点，能提供250G的通信功率。
+&emsp;&emsp;KGCSs，包括收割机山丘站、奈岛站、梅萨南方站、环形撞击坑站、北方一号站、拜科巴努尔站与KSC等站点（除KSC外暂未投入使用），能提供250G的通信功率。
 
 **太空部分**
 
 * Kerbol轨道
 
-&emsp;&emsp;&emsp;&emsp;Kerbal轨道核心中继卫星（建设中，共投放三颗卫星，已入轨两颗，一颗处于转移轨道）
+&emsp;&emsp;&emsp;&emsp;Kerbol轨道核心中继卫星（建设中，共投放三颗卫星，已入轨两颗，一颗处于转移轨道）
 
 * Kerbal系
 
-&emsp;&emsp;&emsp;&emsp;Kerbal同步轨道核心中继卫星
+&emsp;&emsp;&emsp;&emsp;Kerbal赤道轨道核心中继卫星
 
-&emsp;&emsp;&emsp;&emsp;Mun轨道中继卫星
+&emsp;&emsp;&emsp;&emsp;Kerbal远极轨核心中继卫星
 
-&emsp;&emsp;&emsp;&emsp;Mun月宫地面基地通信模组
+&emsp;&emsp;&emsp;&emsp;Mun赤道轨道中继卫星
+
+&emsp;&emsp;&emsp;&emsp;Mun“月宫”地面基地通信模组
