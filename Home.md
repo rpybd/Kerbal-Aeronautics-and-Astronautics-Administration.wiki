@@ -1,4 +1,4 @@
-**坎巴拉航空航天局 （_Kerbal Aeronautics and Astronautics Administration_, KAAA）** 是Kerbin最重要也是规模最庞大的机构之一，负责制定、执行Kerbin的航空航天计划，并开展航空科学和航天科学的研究，其前身是[Kerbin太空探测委员会](wiki/Kerbin-Space-Exploration-Committee)（[KSEC](wiki/Kerbin-Space-Exploration-Committee)）。KAAA的目的是通过探索Kerbin及太空以发展空天科学并最终帮助Kerbals踏足乃至走向深空，同时还负责向外界承接空天任务、向大众宣传普及航空航天知识等。
+&emsp;&emsp;**坎巴拉航空航天局 （_Kerbal Aeronautics and Astronautics Administration_, KAAA）** 是Kerbin最重要也是规模最庞大的机构之一，负责制定、执行Kerbin的航空航天计划，并开展航空科学和航天科学的研究，其前身是[Kerbin太空探测委员会](wiki/Kerbin-Space-Exploration-Committee)（[KSEC](wiki/Kerbin-Space-Exploration-Committee)）。KAAA的目的是通过探索Kerbin及太空以发展空天科学并最终帮助Kerbals踏足乃至走向深空，同时还负责向外界承接空天任务、向大众宣传普及航空航天知识等。
 1. [历史](#历史)
 1. [架构与职能](#架构与职能)
 1. [科技进展](#科技进展)
@@ -9,72 +9,45 @@
 1. [政策](#政策)
 ### 
 ## 历史
-**_Kerbal Aeronautics and Astronautics Administration_(KAAA)**，即坎巴拉航空航天局，是坎星负责空间计划的独立机构，起源于[Kerbin太空探测委员会](wiki/Kerbin-Space-Exploration-Committee)（[KSEC](wiki/Kerbin-Space-Exploration-Committee)）。随着Kerbin社会的发展与科学的进步，Kerbals逐渐对母星外的世界产生了浓厚的兴趣，希望能够一窥究竟；同时他们也希望够更加全面地了解、探索Kerbin。在这样的大背景下，[KSEC](wiki/Kerbin-Space-Exploration-Committee)作为太空计划的研究与咨询机构成立，并在以 _Fract Kerman_ 为首的几任主席的努力下成功为太空事业的发展铺平道路、指明方向。为了进一步推动空天科学发展、实施空间计划，以[KSEC](wiki/Kerbin-Space-Exploration-Committee)为基础组建了KAAA。
+&emsp;&emsp;**_Kerbal Aeronautics and Astronautics Administration_(KAAA)**，即坎巴拉航空航天局，是坎星负责空间计划的独立机构，起源于[Kerbin太空探测委员会](wiki/Kerbin-Space-Exploration-Committee)（[KSEC](wiki/Kerbin-Space-Exploration-Committee)）。随着Kerbin社会的发展与科学的进步，Kerbals逐渐对母星外的世界产生了浓厚的兴趣，希望能够一窥究竟；同时他们也希望够更加全面地了解、探索Kerbin。在这样的大背景下，[KSEC](wiki/Kerbin-Space-Exploration-Committee)作为太空计划的研究与咨询机构成立，并在以 _Fract Kerman_ 为首的几任主席的努力下成功为太空事业的发展铺平道路、指明方向。为了进一步推动空天科学发展、实施空间计划，以[KSEC](wiki/Kerbin-Space-Exploration-Committee)为基础组建了KAAA。
 
-作为独立机构，KAAA成立伊始便显现出了良好的势头，提出了“合同-里程碑-科研”的发展体系，在接收[KSEC](wiki/Kerbin-Space-Exploration-Committee)资源的同时，还积极争取科研发射、探索发射与商业发射任务，以此为依托构建一套严密的体系推动航空航天事业的发展，并在无人探测、载人航天、深空探测、太空建设方面取得了举世瞩目的成就，引发世人的惊叹与无与伦比的太空狂热。首任主席 _Player Kerman_ 领导下的KAAA，除了在多项太空探索的世界记录上取得第一，还在空天科学研究与工程学发展上取得突出成绩，并大力扶持空天企业，形成完善的太空产业链。值得一提的是，KAAA不仅有力推动了航天事业的发展与空天科学的进步，更对基础科学的研究提供了极强的助力，甚至成为主要的基础科学研究机构之一。
+&emsp;&emsp;作为独立机构，KAAA成立伊始便显现出了良好的势头，提出了“合同-里程碑-科研”的发展体系，在接收[KSEC](wiki/Kerbin-Space-Exploration-Committee)资源的同时，还积极争取科研发射、探索发射与商业发射任务，以此为依托构建一套严密的体系推动航空航天事业的发展，并在无人探测、载人航天、深空探测、太空建设方面取得了举世瞩目的成就，引发世人的惊叹与无与伦比的太空狂热。首任主席 _Player Kerman_ 领导下的KAAA，除了在多项太空探索的世界记录上取得第一，还在空天科学研究与工程学发展上取得突出成绩，并大力扶持空天企业，形成完善的太空产业链。值得一提的是，KAAA不仅有力推动了航天事业的发展与空天科学的进步，更对基础科学的研究提供了极强的助力，甚至成为主要的基础科学研究机构之一。
 
 ## 架构与职能
 ## 科技进展
 ## 空天建设进展
 
-&emsp;&emsp;继承了[KSEC](wiki/Kerbin-Space-Exploration-Committee)在轨的大部分航天器，具体包括：
-* 月面资源开采站核心
-* “勘探工”Minus资源测绘与科考卫星（极轨）
-装备有GRAVMAX负引力子探测器、
-伽玛能谱仪、双路磁力计、M4435窄带扫描仪、M700测绘扫描仪等众多先进的探测仪器，
-对Minus资源测绘与科学考察起到了至关重要的作用。按“集成积分企业”合同，于9年128日03:41:30完成变轨。
-“火花”，LF+O。剩余δV约750m/s。
+&emsp;&emsp;KAAA继承了[KSEC](wiki/Kerbin-Space-Exploration-Committee)在轨的大部分航天器，并积极开展建设。当前在轨/在建的Kerbin外航天器与基地具体包括：
 
-* “哨兵”Kerbin小行星测绘器-Sun
-装备有“哨兵”远红外望远镜，专为探测Kerbin周围有威胁的小行星设计、发射，运行在Sun轨道。“哨兵”小行星Sun测绘器功勋卓著，为发现、探测Kerbin周围的危险天体立下了汗马功劳，多次圆满完成任务。“火花”，LF+O。剩余δV约1000m/s。
-预定任务：变轨，继续测绘小行星。预计变轨完成时间：161日。
-尽管设计目标并不包括变轨，但经过精巧的操控，仍然完成变轨操作
-
+**探测器**
 * Mun轨道科考探测器（极轨）
-实验性探测器，装备伽玛能谱仪、双路磁力计、M700测绘扫描仪等先进探测仪器。
-“火花”，LF+O。剩余δV约1000m/s。
+* “勘探工”Minus资源测绘与科考卫星（极轨）
+* “哨兵”Kerbin小行星测绘器-Kerbol
 
-* “Higgs”工程车辆原型-Mun
-小型自动钻探开采机、PAL Crane
+**通信卫星（网）**
+* 2G中继卫星-Mun
+* 核心中继站-Kerbin
+* 远极轨核心中继站-Kerbin
+* 核心中继站-Kerbol
 
-* “Commuter”载人飞船-3人
-CT10“车里雅宾斯克”低温火箭发动机，LH+O。剩余δV约1000m/s。1名飞行员（Jebediah Kerman）、2名工程师。
-可入大气（降落伞）、可降落（着陆支架），可实现RCS微调。
+**空间站**
+* “月宫”Mun轨道空间站-核心舱段
 
+**地面基地**
 * “月宫”Mun空间基地-核心舱段
-核心舱段由“远景”、“命运”、“庇护所”、PXL-R4NCH-3R水培舱、PXL-F15H水产养殖舱组成。3名科学家（2名在研）、1名飞行员、1名工程师。
-ILC-18K仓库*2
-大量电池、12个巨人XL太阳能电池板（已损坏1）组成的电力系统能提供充沛的电力。
-通信功率30G（15G*2，直连、中继）。具备科考仪器。
-扩建能力（大型）：电力舱段*1、主体结构*1。可用PPD-MULT多点连接位5（“贵宾犬”与“犀牛”引擎各占用1，均为LF+O）。
+* 月面资源开采站核心
 
-* “月宫”Mun轨道空间站-核心舱段。具备大、中、小型夹具装置对接口，具备未来升级扩建的能力，同时也能为多种航天器提供停泊平台。模块化建设，包含电力舱段、核心舱段、ISRU舱段、动力舱段与停泊平台。通信功率2G（直连、中继）
-电力舱段装备2.5m核反应堆（四氟化铀，最大输出功率451.0MW、最大热能功率74.3MW）与热能发电机（），XR-100高温散热器。由于设计问题，热能发电机似乎无法正常工作。
-核心舱段由“远景”、“旅社”、“命运”组成，2名科学家、1名飞行员、1名工程师。
-ISRU舱段装备250转化炉、ISRU电解器、、ISRU大型资源处理器、ISRU冷凝器、ISRU Fabrikator与AISRU-合成器。
-动力舱段“矢量”。
-停泊平台：大型夹具装置对接口*2、夹具装置对接口*2、小型夹具装置对接口*4。当前停泊MK2着陆仓（小型夹具装置对接口*1），1名飞行员、1名工程师。
-扩建能力（大型）：电力舱段*1、ISRU舱段*1、主体结构*1
+**运载飞船**
+* “Commuter”载人飞船-3人
 
-* 月面资源开采站核心。1.25m核反应堆（四氟化铀，最大输出功率73.0MW、最大热能功率52.1MW）与热能发电机（），XR-150高温散热器。250转化炉*2。大型可伸展通用钻探机。可存储矿石1500*3、各种燃料（CDT2503*2）CT10“车里雅宾斯克”低温火箭发动机，LH+O。
-由于设计问题，存在右半舱段着陆轮缺失的问题
-
-* 22.4G中继卫星-Mun。2G中继、500K直连。“火花”引擎，位于Mun赤道轨道。
-
-* 核心中继站-Kerbin。中继100G*3、15G*6、2G*3，直连100G*3、15G*2、其余若干。“船长”引擎，位于Kerbin赤道轨道。预留6个标准扩展口（主体*3、通信模块*3）
-* 核心中继站-Sun。中继100G*3、15G*6、2G*3，直连100G*3、15G*2、其余若干。“主帆”引擎，位于Sun赤道轨道。预留6个标准扩展口（主体*3、通信模块*3）
-* 远极轨核心中继站-Kerbin。中继100G*3、15G*6、2G*3，直连100G*3、15G*2、其余若干。“船长”引擎，位于Kerbin极轨，轨道倾角90°。无预留扩展口。
-
-9年128日03:41:30，依集成积分企业合约，对“勘探工” Minus资源测绘与科考卫星（极轨）完成变轨。
-9年230日02:30:00，Kerbin远极轨核心中继站网络建设完成。
+**科考车辆与设施**
+* “Higgs”工程车辆原型-Mun
 
 ## 任务历史
-
-9年79日0:58:00，按C7航天部门要求，在发射台测试IFS低温双槽储罐（CDT2002）：测试完成，得到了些不错的数据。测试者Jebediah Kerman。收入8442，科技1，声望2。
-马科索建筑玩具：环绕Kerbin的空间站。计划中。
-研发部门：测绘对Kerbin有威胁的10颗小行星。由在轨[“哨兵”Kerbin小行星测绘器-Sun]完成，变轨中。
-Jebediah Kerman废品回收与飞船部件公司：环绕Minus的空间站。计划中。
-弗洛伊德动力研究实验室：环绕Mun的空间站。计划中。
+1. 马科索建筑玩具：环绕Kerbin的空间站。计划中。
+1. 研发部门：测绘对Kerbin有威胁的10颗小行星。由在轨[“哨兵”Kerbin小行星测绘器-Kerbol](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Spacecraft-&-Space-Station)完成，变轨中。
+1. Jebediah Kerman废品回收与飞船部件公司：环绕Minus的空间站。计划中。
+1. 弗洛伊德动力研究实验室：环绕Mun的空间站。计划中。
 
 ## 航天人员
 ## 未来目标
