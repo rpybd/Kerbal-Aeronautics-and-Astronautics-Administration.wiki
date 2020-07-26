@@ -1,0 +1,1 @@
+&emsp;&emsp;[KAAA](home)在继承了[KSEC](wiki/Kerbin-Space-Exploration-Committee)的飞船设计、发射计划等知识产权，及在轨的大部分航天器等固定资产的基础上，还积极设计、制造并发射新的航天器。
