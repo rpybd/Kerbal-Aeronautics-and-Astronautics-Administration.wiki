@@ -17,7 +17,7 @@
 ## 科技进展
 ## 空天建设进展
 
-&emsp;&emsp;KAAA继承了[KSEC](wiki/Kerbin-Space-Exploration-Committee)在轨的大部分航天器，并积极开展建设。当前在轨/在建的Kerbin外航天器与基地具体包括：
+&emsp;&emsp;KAAA继承了[KSEC](wiki/Kerbin-Space-Exploration-Committee)在轨的大部分航天器，并积极开展建设。当前在轨/在建的Kerbin外航天器与基地具体参见[Spacecraft & Space Station](https://github.com/rpybd/Kerbal-Aeronautics-and-Astronautics-Administration/wiki/Spacecraft-&-Space-Station)。
 
 **探测器**
 * Mun轨道科考探测器（极轨）
@@ -31,11 +31,11 @@
 * 核心中继站-Kerbol
 
 **空间站**
-* “月宫”Mun轨道空间站-核心舱段
+* “月宫”Mun轨道空间站（在建）
 
 **地面基地**
-* “月宫”Mun空间基地-核心舱段
-* 月面资源开采站核心
+* “月宫”Mun空间基地（在建）
+* 月面资源开采站核心（在建）
 
 **运载飞船**
 * “Commuter”载人飞船-3人
